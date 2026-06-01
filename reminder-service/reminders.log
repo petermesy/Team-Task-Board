@@ -1,0 +1,9 @@
+[2026-06-01T14:06:56.013Z] [Event: approaching_deadline_poll] Task ID: 1 | Title: "Fix login crash on iOS" | Due Date: 2026-06-01 | Priority: High | Assignee: Abebe
+[2026-06-01T14:06:56.014Z] [Event: approaching_deadline_poll] Task ID: 3 | Title: "Prepare weekly status deck" | Due Date: 2026-06-01 | Priority: Low | Assignee: Sarah
+[2026-06-01T14:08:21.904Z] [Event: approaching_deadline_poll] Task ID: 1 | Title: "Fix login crash on iOS" | Due Date: 2026-06-01 | Priority: High | Assignee: Abebe
+[2026-06-01T14:08:21.905Z] [Event: approaching_deadline_poll] Task ID: 3 | Title: "Prepare weekly status deck" | Due Date: 2026-06-01 | Priority: Low | Assignee: Sarah
+[2026-06-01T14:10:47.281Z] [Event: approaching_deadline_poll] Task ID: 1 | Title: "Fix login crash on iOS" | Due Date: 2026-06-01 | Priority: High | Assignee: Abebe
+[2026-06-01T14:10:47.282Z] [Event: approaching_deadline_poll] Task ID: 3 | Title: "Prepare weekly status deck" | Due Date: 2026-06-01 | Priority: Low | Assignee: Sarah
+[2026-06-01T14:20:55.701Z] [Event: approaching_deadline_poll] Task ID: 1 | Title: "Fix login crash on iOS" | Due Date: 2026-06-01 | Priority: High | Assignee: Abebe
+[2026-06-01T14:20:55.703Z] [Event: approaching_deadline_poll] Task ID: 3 | Title: "Prepare weekly status deck" | Due Date: 2026-06-01 | Priority: Low | Assignee: Sarah
+[2026-06-01T14:23:01.191Z] [Event: realtime_alert_(task_created)] Task ID: 4 | Title: "Do an Assignment" | Due Date: 2026-06-01 | Priority: Medium | Assignee: Firaol
