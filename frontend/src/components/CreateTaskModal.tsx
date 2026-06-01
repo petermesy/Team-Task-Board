@@ -171,7 +171,7 @@ export const CreateTaskModal: React.FC<CreateTaskModalProps> = ({ isOpen, onClos
           {/* Dynamic Factory Fields */}
           {taskType === 'Bug' && (
             <div className="form-group" style={{ backgroundColor: 'rgba(239, 68, 68, 0.05)', padding: '1rem', borderRadius: '8px' }}>
-              <label className="form-label" style={{ color: 'var(--type-bug-bg)' }}>Bug Reproduction Steps</label>
+              <label className="form-label" style={{ color: 'var(--type-bug-bg)' }}>Bug Reproduction Step</label>
               <textarea 
                 className="form-input" 
                 placeholder="1. Go to page X... 2. Click Y... 3. Observe crash" 
